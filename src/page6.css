@@ -1,0 +1,15 @@
+#header{
+     background-color: aliceblue;
+     height: 30px;
+     width: 100%;
+}
+#section{
+     background-color: bisque;
+     height: calc(100% - 60px);
+     width: 100%;
+}
+#footer{
+     background-color: rgb(87, 54, 11);
+     height: 30px;
+     width: 100%;
+}
